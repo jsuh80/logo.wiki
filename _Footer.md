@@ -1,2 +1,1 @@
 ![](http://brandongaille.com/wp-content/uploads/2014/03/Allston-Trading-Company-Logo.png)![]
-![](http://www.chicagobusiness.com/apps/pbcsi.dll/storyimage/CG/20150228/ISSUE01/302289980/AR/0/AR-302289980.jpg)
